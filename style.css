@@ -1,0 +1,406 @@
+/* --- General & Body Styling (Element Selectors) --- */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    line-height: 1.6;
+    color: white;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    min-height: 100vh;
+}
+
+h1, h2, h3 {
+    line-height: 1.2;
+    margin-bottom: 20px;
+}
+
+h1 {
+    font-size: 2.8em;
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
+}
+
+h2 {
+    font-size: 2.2em;
+    color: #ff9a78; /* A slightly softer orange */
+    position: relative;
+    padding-bottom: 10px;
+}
+
+/* Pseudo-element for a decorative underline on h2 */
+h2::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 60px;
+    height: 3px;
+    background-color: #ff6b35;
+    border-radius: 2px;
+}
+
+p {
+    margin-bottom: 15px;
+}
+
+a {
+    color: #ff9a78;
+    text-decoration: none;
+}
+
+/* --- Navigation Styling --- */
+.main-nav {
+    background-color: rgba(255, 255, 255, 0.1);
+    padding: 15px 0;
+    text-align: center;
+    backdrop-filter: blur(10px);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.nav-links {
+    display: flex; /* Using Flexbox for navigation */
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.nav-links a {
+    color: white;
+    text-decoration: none;
+    padding: 8px 15px;
+    border-radius: 20px;
+    transition: background-color 0.3s, color 0.3s;
+}
+
+/* Pseudo-class for hover effect */
+.nav-links a:hover {
+    background-color: #ff6b35;
+    color: white;
+}
+
+.nav-links a.active {
+    font-weight: bold;
+    background-color: rgba(255, 107, 53, 0.7);
+}
+
+/* --- Layout & Containers --- */
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 40px 20px;
+}
+
+.content-box {
+    background-color: rgba(255, 255, 255, 0.1);
+    padding: 30px;
+    border-radius: 15px;
+    margin-bottom: 30px;
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.15); /* Box Model: Border */
+}
+
+/* --- Home Page Specifics --- */
+#main-header {
+    text-align: center;
+    padding: 80px 20px;
+}
+
+#features .features-container {
+    display: flex; /* Flexbox for features section */
+    flex-wrap: wrap;
+    justify-content: space-around;
+    gap: 20px;
+}
+
+.feature-item {
+    text-align: center;
+    flex: 1;
+    min-width: 250px;
+}
+
+#video-section {
+    text-align: center;
+}
+
+.video-wrapper {
+    position: relative;
+    padding-bottom: 56.25%; /* 16:9 aspect ratio */
+    height: 0;
+    overflow: hidden;
+    max-width: 100%;
+    background: #000;
+    border-radius: 15px;
+    margin-top: 20px;
+    border: 2px solid rgba(255, 255, 255, 0.2);
+}
+
+.video-wrapper iframe {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+}
+
+/* --- Gallery Page (CSS Grid) --- */
+.gallery-grid {
+    display: grid; /* Grid for the gallery */
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 20px;
+}
+
+.gallery-item {
+    background-color: rgba(255, 255, 255, 0.1);
+    border-radius: 15px;
+    overflow: hidden;
+    backdrop-filter: blur(10px);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    border: 1px solid rgba(255, 255, 255, 0.15);
+}
+
+.gallery-item:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+}
+
+.gallery-item img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+    display: block;
+}
+
+.gallery-item-caption {
+    padding: 20px; /* Box Model: Padding */
+}
+
+.gallery-item-caption h3 {
+    margin-top: 0;
+    margin-bottom: 10px;
+    color: #ff9a78;
+}
+
+/* --- Schedule & Contact Pages --- */
+.split-layout {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 40px;
+}
+
+#audio-guide {
+    text-align: center;
+}
+
+#audio-guide audio {
+    width: 100%;
+    max-width: 500px;
+    margin-top: 15px;
+}
+
+/* Wrapper for tables to allow horizontal scrolling */
+.table-container {
+    width: 100%;
+    overflow-x: auto;
+}
+
+/* --- Table Styling (schedule.html) --- */
+
+.schedule-table {
+    width: 100%; 
+    min-width: 600px; 
+    margin: 0 auto; 
+    border-collapse: collapse;
+    font-size: 1em;
+}
+
+.schedule-table th, .schedule-table td {
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    padding: 12px 15px;
+    text-align: left;
+}
+
+.schedule-table thead tr {
+    background-color: rgba(255, 107, 53, 0.8);
+}
+
+/* Pseudo-class for table row striping */
+.schedule-table tbody tr:nth-child(even) {
+    background-color: rgba(255, 255, 255, 0.05);
+}
+
+.status-badge {
+    padding: 4px 10px;
+    border-radius: 12px;
+    font-size: 0.8em;
+    font-weight: bold;
+    color: white;
+}
+.status-completed { background-color: #28a745; }
+.status-ongoing { background-color: #ffc107; color: #333; }
+.status-upcoming { background-color: #17a2b8; }
+
+
+/* --- Form Styling (registration.html & contact.html) --- */
+form fieldset {
+    border: 2px solid rgba(255, 255, 255, 0.3);
+    padding: 25px;
+    margin-bottom: 25px;
+    border-radius: 10px;
+}
+
+form legend {
+    color: #ff6b35;
+    font-size: 1.3em;
+    font-weight: bold;
+    padding: 0 10px;
+}
+
+.form-group {
+    margin-bottom: 20px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: bold;
+}
+
+/* Attribute Selectors for styling inputs */
+input[type="text"],
+input[type="email"],
+input[type="tel"],
+select,
+textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid transparent;
+    border-radius: 5px;
+    font-size: 1em;
+    background-color: rgba(255, 255, 255, 0.2);
+    color: white;
+    transition: border-color 0.3s, background-color 0.3s;
+}
+
+input::placeholder, textarea::placeholder {
+    color: rgba(255,255,255,0.7);
+}
+
+input:focus, select:focus, textarea:focus {
+    outline: none;
+    border-color: #ff6b35;
+    background-color: rgba(0, 0, 0, 0.2);
+}
+
+.form-row {
+    display: flex;
+    gap: 20px;
+}
+
+.form-row > div {
+    flex: 1;
+}
+
+/* --- Buttons & Links --- */
+.btn {
+    background-color: #ff6b35;
+    color: white;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 25px;
+    font-size: 1.1em;
+    cursor: pointer;
+    text-decoration: none;
+    display: inline-block;
+    transition: background-color 0.3s, transform 0.3s;
+    text-align: center;
+}
+
+.btn:hover {
+    background-color: #e65c2e;
+    transform: translateY(-2px);
+}
+
+.btn-full-width {
+    width: 100%;
+}
+
+/* --- Social Media Links --- */
+.social-links {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-bottom: 30px;
+}
+
+.social-links a {
+    color: white;
+    padding: 12px 20px;
+    text-decoration: none;
+    border-radius: 20px;
+    font-weight: bold;
+    transition: transform 0.2s;
+}
+.social-links a:hover {
+    transform: scale(1.05);
+}
+
+.social-fb { background-color: #1877f2; }
+.social-tw { background-color: #1da1f2; }
+.social-in { background-color: #e4405f; }
+.social-li { background-color: #0a66c2; }
+.social-yt { background-color: #ff0000; }
+
+/* --- Footer --- */
+.main-footer {
+    text-align: center;
+    padding: 30px 20px;
+    margin-top: 30px;
+    border-top: 1px solid rgba(255, 255, 255, 0.2);
+}
+.main-footer p {
+    margin: 0;
+}
+
+/* --- RESPONSIVE DESIGN (Media Queries) --- */
+
+/* For Tablets */
+@media (max-width: 992px) {
+    h1 { font-size: 2.5em; }
+    h2 { font-size: 2em; }
+    .split-layout {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* For Mobile Phones */
+@media (max-width: 768px) {
+    h1 { font-size: 2.2em; }
+    .container { padding: 20px 15px; }
+    .nav-links {
+        gap: 5px;
+        justify-content: center;
+    }
+    .nav-links a {
+        padding: 6px 10px;
+        font-size: 0.9em;
+    }
+    #features .features-container {
+        flex-direction: column;
+    }
+    .form-row {
+        flex-direction: column;
+        gap: 0;
+    }
+    .gallery-grid {
+        grid-template-columns: 1fr;
+    }
+}

@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TechFest 2025 - Registration</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    
+    <nav class="main-nav">
+        <div class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="events.html">Events</a>
+            <a href="schedule.html">Schedule</a>
+            <a href="registration.html" class="active">Register</a>
+            <a href="gallery.html">Gallery</a>
+            <a href="contact.html">Contact</a>
+        </div>
+    </nav>
+
+    <main class="container" style="max-width: 800px;">
+        <h1 style="text-align: center;">Event Registration</h1>
+
+        <section class="content-box">
+            <form action="#" method="post">
+                
+                <fieldset>
+                    <legend>Personal Information</legend>
+                    <div class="form-group">
+                        <label for="fullname">Full Name *</label>
+                        <input type="text" id="fullname" name="fullname" required>
+                    </div>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="email">Email *</label>
+                            <input type="email" id="email" name="email" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="phone">Phone *</label>
+                            <input type="tel" id="phone" name="phone" required>
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label for="college">College/University *</label>
+                        <input type="text" id="college" name="college" required>
+                    </div>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="year">Year of Study</label>
+                            <select id="year" name="year">
+                                <option value="">Select Year</option>
+                                <option value="1st">1st Year</option>
+                                <option value="2nd">2nd Year</option>
+                                <option value="3rd">3rd Year</option>
+                                <option value="4th">4th Year</option>
+                                <option value="postgrad">Post Graduate</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="branch">Branch/Department</label>
+                            <input type="text" id="branch" name="branch">
+                        </div>
+                    </div>
+                </fieldset>
+
+                <fieldset>
+                    <legend>Event Selection</legend>
+                    <div class="form-group">
+                        <label for="tshirt">T-Shirt Size</label>
+                        <select id="tshirt" name="tshirt">
+                            <option value="">Select Size</option>
+                            <option value="S">Small (S)</option>
+                            <option value="M">Medium (M)</option>
+                            <option value="L">Large (L)</option>
+                            <option value="XL">Extra Large (XL)</option>
+                        </select>
+                    </div>
+                </fieldset>
+
+                <fieldset>
+                    <legend>Additional Information</legend>
+                    <div class="form-group">
+                        <label for="comments">Additional Comments</label>
+                        <textarea id="comments" name="comments" rows="4" placeholder="Any special requirements, team member details, etc..."></textarea>
+                    </div>
+                    <div>
+                        <label style="display: flex; align-items: flex-start;">
+                            <input type="checkbox" name="terms" value="yes" required style="margin-right: 10px; margin-top: 5px; transform: scale(1.2);">
+                            <span>I agree to the <a href="#">terms and conditions</a> and <a href="#">privacy policy</a> *</span>
+                        </label>
+                    </div>
+                </fieldset>
+
+                <div style="text-align: center; margin-top: 30px;">
+                    <button type="submit" class="btn btn-full-width">Register for TechFest 2025</button>
+                </div>
+            </form>
+        </section>
+    </main>
+
+    <footer class="main-footer">
+        <p>&copy; 2025 TechFest. All rights reserved.</p>
+    </footer>
+</body>
+</html>
